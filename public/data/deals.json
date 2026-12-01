@@ -1,31 +1,31 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-11-29T20:28:50.928Z",
+    "updated_at": "2026-12-01T01:58:16.582Z",
     "note": "Publicly verifiable store deals. Personalized account-only offers are tracked by type but cannot be assumed available to every shopper.",
     "source_checks": [
       {
-        "source": "ScrapeOps / Walmart",
-        "status": 403,
-        "checked_at": "2026-11-29T20:28:50.928Z",
-        "attempted": 1,
-        "matched": 0
-      },
-      {
         "source": "Thunderbit / Sam's Club",
         "status": 402,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "error": "insufficient_credits"
       },
       {
         "source": "Thunderbit / Walmart",
         "status": 402,
-        "checked_at": "2026-11-29T20:28:50.928Z"
+        "checked_at": "2026-12-01T01:58:16.582Z"
+      },
+      {
+        "source": "ScrapeOps / Walmart",
+        "status": 403,
+        "checked_at": "2026-12-01T01:58:16.582Z",
+        "attempted": 1,
+        "matched": 0
       },
       {
         "source": "Flipp/Wishabi Farmington",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "flyers": 5,
         "items": 610,
         "deals": {
@@ -35,9 +35,22 @@
         }
       },
       {
+        "source": "Open Prices",
+        "status": 200,
+        "checked_at": "2026-12-01T01:58:16.582Z",
+        "nearby_rows": 0,
+        "matched": 0
+      },
+      {
+        "source": "Sam's Club",
+        "status": 200,
+        "checked_at": "2026-12-01T01:58:16.582Z",
+        "blocked": true
+      },
+      {
         "source": "Flipp/Wishabi NM 87101",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "flyers": 2,
         "items": 439,
         "deals": {
@@ -47,16 +60,9 @@
         }
       },
       {
-        "source": "Open Prices",
-        "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
-        "nearby_rows": 0,
-        "matched": 0
-      },
-      {
         "source": "Flipp/Wishabi NM 87501",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "flyers": 2,
         "items": 439,
         "deals": {
@@ -68,7 +74,7 @@
       {
         "source": "Flipp/Wishabi NM 88001",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "flyers": 3,
         "items": 529,
         "deals": {
@@ -78,15 +84,9 @@
         }
       },
       {
-        "source": "Sam's Club",
-        "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
-        "blocked": true
-      },
-      {
         "source": "Flipp/Wishabi NM 88201",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "flyers": 2,
         "items": 439,
         "deals": {
@@ -98,13 +98,13 @@
       {
         "source": "Walmart",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "blocked": true
       },
       {
         "source": "Safeway product API",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "store_id": "2004",
         "searched": 121,
         "matched": 111
@@ -112,16 +112,16 @@
       {
         "source": "Kroger API / Smith's",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "location_id": "70600409"
       },
       {
         "source": "Albertsons product API",
         "status": 200,
-        "checked_at": "2026-11-29T20:28:50.928Z",
+        "checked_at": "2026-12-01T01:58:16.582Z",
         "store_id": "824",
         "searched": 121,
-        "matched": 114
+        "matched": 113
       }
     ]
   },
