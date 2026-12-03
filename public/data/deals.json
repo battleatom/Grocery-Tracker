@@ -1,13 +1,13 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-12-02T10:48:06.949Z",
+    "updated_at": "2026-12-03T15:02:07.935Z",
     "note": "Publicly verifiable store deals. Personalized account-only offers are tracked by type but cannot be assumed available to every shopper.",
     "source_checks": [
       {
         "source": "Flipp/Wishabi Farmington",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "flyers": 4,
         "items": 687,
         "deals": {
@@ -17,27 +17,9 @@
         }
       },
       {
-        "source": "ScrapeOps / Walmart",
-        "status": 403,
-        "checked_at": "2026-12-02T10:48:06.949Z",
-        "attempted": 1,
-        "matched": 0
-      },
-      {
-        "source": "Thunderbit / Walmart",
-        "status": 402,
-        "checked_at": "2026-12-02T10:48:06.949Z"
-      },
-      {
-        "source": "Thunderbit / Sam's Club",
-        "status": 402,
-        "checked_at": "2026-12-02T10:48:06.949Z",
-        "error": "insufficient_credits"
-      },
-      {
         "source": "Flipp/Wishabi NM 87101",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "flyers": 1,
         "items": 278,
         "deals": {
@@ -49,7 +31,7 @@
       {
         "source": "Flipp/Wishabi NM 87501",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "flyers": 1,
         "items": 278,
         "deals": {
@@ -59,9 +41,34 @@
         }
       },
       {
+        "source": "ScrapeOps / Walmart",
+        "status": 403,
+        "checked_at": "2026-12-03T15:02:07.935Z",
+        "attempted": 1,
+        "matched": 0
+      },
+      {
+        "source": "Thunderbit / Sam's Club",
+        "status": 402,
+        "checked_at": "2026-12-03T15:02:07.935Z",
+        "error": "insufficient_credits"
+      },
+      {
+        "source": "Thunderbit / Walmart",
+        "status": 402,
+        "checked_at": "2026-12-03T15:02:07.935Z"
+      },
+      {
+        "source": "Open Prices",
+        "status": 200,
+        "checked_at": "2026-12-03T15:02:07.935Z",
+        "nearby_rows": 0,
+        "matched": 0
+      },
+      {
         "source": "Flipp/Wishabi NM 88001",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "flyers": 2,
         "items": 312,
         "deals": {
@@ -71,9 +78,15 @@
         }
       },
       {
+        "source": "Sam's Club",
+        "status": 200,
+        "checked_at": "2026-12-03T15:02:07.935Z",
+        "blocked": true
+      },
+      {
         "source": "Flipp/Wishabi NM 88201",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "flyers": 1,
         "items": 278,
         "deals": {
@@ -83,28 +96,15 @@
         }
       },
       {
-        "source": "Sam's Club",
-        "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
-        "blocked": true
-      },
-      {
         "source": "Walmart",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "blocked": true
-      },
-      {
-        "source": "Open Prices",
-        "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
-        "nearby_rows": 0,
-        "matched": 0
       },
       {
         "source": "Safeway product API",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "store_id": "2004",
         "searched": 121,
         "matched": 112
@@ -112,16 +112,16 @@
       {
         "source": "Kroger API / Smith's",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "location_id": "70600409"
       },
       {
         "source": "Albertsons product API",
         "status": 200,
-        "checked_at": "2026-12-02T10:48:06.949Z",
+        "checked_at": "2026-12-03T15:02:07.935Z",
         "store_id": "824",
         "searched": 121,
-        "matched": 114
+        "matched": 113
       }
     ]
   },
