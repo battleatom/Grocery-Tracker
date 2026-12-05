@@ -1,7 +1,7 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-12-04T20:47:42.374Z",
+    "updated_at": "2026-12-05T20:27:02.447Z",
     "mode": "verified",
     "stores": [
       "Sam's Club",
@@ -25,14 +25,39 @@
       "personalized_coupon"
     ],
     "automation": {
-      "last_run": "2026-12-04T20:47:42.374Z",
-      "matched": 479,
+      "last_run": "2026-12-05T20:27:02.447Z",
+      "matched": 482,
       "schedule": "daily",
       "source_checks": [
         {
+          "source": "ScrapeOps / Walmart",
+          "status": 403,
+          "checked_at": "2026-12-05T20:27:02.447Z",
+          "attempted": 1,
+          "matched": 0
+        },
+        {
+          "source": "Thunderbit / Walmart",
+          "status": 402,
+          "checked_at": "2026-12-05T20:27:02.447Z"
+        },
+        {
+          "source": "Thunderbit / Sam's Club",
+          "status": 402,
+          "checked_at": "2026-12-05T20:27:02.447Z",
+          "error": "insufficient_credits"
+        },
+        {
+          "source": "Open Prices",
+          "status": 200,
+          "checked_at": "2026-12-05T20:27:02.447Z",
+          "nearby_rows": 0,
+          "matched": 0
+        },
+        {
           "source": "Flipp/Wishabi Farmington",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "flyers": 4,
           "items": 687,
           "deals": {
@@ -42,20 +67,15 @@
           }
         },
         {
-          "source": "Thunderbit / Sam's Club",
-          "status": 402,
-          "checked_at": "2026-12-04T20:47:42.374Z",
-          "error": "insufficient_credits"
-        },
-        {
-          "source": "Thunderbit / Walmart",
-          "status": 402,
-          "checked_at": "2026-12-04T20:47:42.374Z"
+          "source": "Sam's Club",
+          "status": 200,
+          "checked_at": "2026-12-05T20:27:02.447Z",
+          "blocked": true
         },
         {
           "source": "Flipp/Wishabi NM 87101",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "flyers": 1,
           "items": 278,
           "deals": {
@@ -63,18 +83,11 @@
             "Albertsons": 248,
             "Walmart": 0
           }
-        },
-        {
-          "source": "ScrapeOps / Walmart",
-          "status": 403,
-          "checked_at": "2026-12-04T20:47:42.374Z",
-          "attempted": 1,
-          "matched": 0
         },
         {
           "source": "Flipp/Wishabi NM 87501",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "flyers": 1,
           "items": 278,
           "deals": {
@@ -84,9 +97,15 @@
           }
         },
         {
+          "source": "Walmart",
+          "status": 200,
+          "checked_at": "2026-12-05T20:27:02.447Z",
+          "blocked": true
+        },
+        {
           "source": "Flipp/Wishabi NM 88001",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "flyers": 2,
           "items": 312,
           "deals": {
@@ -98,7 +117,7 @@
         {
           "source": "Flipp/Wishabi NM 88201",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "flyers": 1,
           "items": 278,
           "deals": {
@@ -108,28 +127,9 @@
           }
         },
         {
-          "source": "Sam's Club",
-          "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
-          "blocked": true
-        },
-        {
-          "source": "Walmart",
-          "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
-          "blocked": true
-        },
-        {
-          "source": "Open Prices",
-          "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
-          "nearby_rows": 0,
-          "matched": 0
-        },
-        {
           "source": "Safeway product API",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "store_id": "2004",
           "searched": 121,
           "matched": 112
@@ -137,16 +137,16 @@
         {
           "source": "Kroger API / Smith's",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "location_id": "70600409"
         },
         {
           "source": "Albertsons product API",
           "status": 200,
-          "checked_at": "2026-12-04T20:47:42.374Z",
+          "checked_at": "2026-12-05T20:27:02.447Z",
           "store_id": "824",
           "searched": 121,
-          "matched": 112
+          "matched": 113
         }
       ],
       "policy": "Public weekly-ad deals via Flipp; Smith's full catalog via official Kroger API when credentials are configured. Preserve prior verified values when a source fails."
@@ -186,8 +186,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971285562",
           "upc": "0020786500000"
@@ -203,23 +203,23 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971285562",
           "upc": "0020786500000"
         },
         {
-          "price": 4.99,
+          "price": 2.59,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Tyson® All Natural Fresh Boneless Skinless Chicken Breasts 1 lb",
+          "label": "Heritage Farm® Boneless Skinless Chicken Breasts 1 lb",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -247,38 +247,38 @@
           "automated": false
         },
         {
-          "price": 12,
+          "price": 8.99,
           "promo_price": null,
-          "unit_price": 0.47,
+          "unit_price": 0.28,
           "unit": "lb",
-          "label": "Signature Select Ground Beef Patties 80% Lean 20% Fat - 25.6 Oz",
+          "label": "Ground Beef And Pork Blend 80% Lean 20% Fat - 32 OZ",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971077080",
-          "upc": "0002113035054"
+          "pid": "971245775",
+          "upc": "0002718256550"
         },
         {
-          "price": 10.49,
+          "price": 8.99,
           "promo_price": null,
-          "unit_price": 0.66,
+          "unit_price": 0.28,
           "unit": "lb",
-          "label": "Verde Grass Fed Organic Ground Beef 80/20 - 16 OZ",
+          "label": "Ground Beef And Pork Blend 80% Lean 20% Fat - 32 OZ",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971098500",
-          "upc": "0085759810025"
+          "pid": "971245775",
+          "upc": "0002718256550"
         },
         {
           "price": 6.99,
@@ -289,8 +289,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -304,21 +304,21 @@
         null,
         null,
         {
-          "price": 6.99,
-          "promo_price": null,
-          "unit_price": 4.66,
+          "price": 5.99,
+          "promo_price": 4.99,
+          "unit_price": 4.99,
           "unit": "each",
-          "label": "Open Nature Eggs Cage Free Large Grade A Brown - 18 Count",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Eggland's Best Cage Free Large Brown Eggs - 12 Count",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960079385",
-          "upc": "0007989311072"
+          "pid": "138350144",
+          "upc": "0071514151464"
         },
         {
           "price": 6.99,
@@ -331,8 +331,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960079385",
           "upc": "0007989311072"
@@ -346,8 +346,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -379,8 +379,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184020192",
           "upc": "0002113000750"
@@ -396,8 +396,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184020192",
           "upc": "0002113000750"
@@ -411,8 +411,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -444,8 +444,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184100012",
           "upc": "0048410001201"
@@ -461,8 +461,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184100012",
           "upc": "0048410001201"
@@ -476,8 +476,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -509,8 +509,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970862402",
           "upc": "0002113032339"
@@ -526,8 +526,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970862402",
           "upc": "0002113032339"
@@ -541,8 +541,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -564,21 +564,21 @@
           "observed": "2026-09-19"
         },
         {
-          "price": 5.99,
+          "price": 4.99,
           "promo_price": null,
-          "unit_price": 5.99,
+          "unit_price": 4.99,
           "unit": "each",
-          "label": "Fresh Cut Pineapple Bowl - 24 Oz",
+          "label": "Gold Pineapple",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960131462",
-          "upc": "0024217000000"
+          "pid": "184150173",
+          "upc": "0048415030902"
         },
         {
           "price": 5.99,
@@ -591,8 +591,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960131462",
           "upc": "0024217000000"
@@ -606,8 +606,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -643,8 +643,8 @@
           "source_scope": "new_mexico",
           "source_zip": "88001",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8242149?locale=en-us&postal_code=88001",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         },
         null,
@@ -657,8 +657,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -682,8 +682,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960085786",
           "upc": "0007045900573"
@@ -699,8 +699,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960085786",
           "upc": "0007045900573"
@@ -714,8 +714,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -747,8 +747,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971098948",
           "upc": "0002370006026"
@@ -764,23 +764,23 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188660203",
           "upc": "0007527890969"
         },
         {
-          "price": 11.49,
-          "promo_price": 10.99,
+          "price": 14.99,
+          "promo_price": 12.99,
           "unit_price": null,
           "unit": "lb",
-          "label": "Just Bare Fully Cooked Lightly Breaded Chicken Breast Bites 1.5 lb",
+          "label": "Tyson Frozen Chicken Nuggets Family Pack 4 lb",
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -804,8 +804,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960472086",
           "upc": "0004280010953"
@@ -821,8 +821,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960472086",
           "upc": "0004280010953"
@@ -836,8 +836,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -861,8 +861,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960002359",
           "upc": "0007225003706"
@@ -878,8 +878,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960002359",
           "upc": "0007225003706"
@@ -893,8 +893,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -918,8 +918,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960267545",
           "upc": "0002113008283"
@@ -935,8 +935,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960267545",
           "upc": "0002113008283"
@@ -950,8 +950,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -989,8 +989,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010121",
           "upc": "0002113007002"
@@ -1006,8 +1006,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010121",
           "upc": "0002113007002"
@@ -1021,8 +1021,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1060,8 +1060,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970672036",
           "upc": "0002113032827"
@@ -1077,8 +1077,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960050143",
           "upc": "0068954408301"
@@ -1092,8 +1092,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1108,20 +1108,20 @@
         null,
         {
           "price": 13.96,
-          "promo_price": null,
-          "unit_price": 3.49,
+          "promo_price": 9.96,
+          "unit_price": 2.49,
           "unit": "lb",
-          "label": "Assorted Pork Loin Chops Value Pack - 4 Lb",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Whole Boneless Pork Loin - 4 Lb",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "188250050",
-          "upc": "0020335600000"
+          "pid": "188260100",
+          "upc": "0020323500000"
         },
         {
           "price": 13.96,
@@ -1134,8 +1134,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188260100",
           "upc": "0020323500000"
@@ -1149,8 +1149,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1188,8 +1188,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184290007",
           "upc": "0048429000701"
@@ -1205,8 +1205,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184290007",
           "upc": "0048429000701"
@@ -1220,8 +1220,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1245,8 +1245,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184290007",
           "upc": "0048429000701"
@@ -1262,8 +1262,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184290007",
           "upc": "0048429000701"
@@ -1277,8 +1277,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1302,8 +1302,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184500035",
           "upc": "0002113053056"
@@ -1319,8 +1319,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184500035",
           "upc": "0002113053056"
@@ -1334,8 +1334,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1359,8 +1359,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "126400108",
           "upc": "0002970000141"
@@ -1376,8 +1376,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "126400108",
           "upc": "0002970000141"
@@ -1391,8 +1391,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1406,38 +1406,38 @@
         null,
         null,
         {
-          "price": 11.99,
-          "promo_price": 10.79,
-          "unit_price": 0.36,
+          "price": 10.99,
+          "promo_price": null,
+          "unit_price": 0.29,
           "unit": "each",
-          "label": "GoGo squeeZ YogurtZ, Variety Pack Blueberry Berry - 10 - 3 Oz",
+          "label": "GoGo squeeZ Applesauce Variety Pack Apple Banana Strawberry - 12-3.2 Oz",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
+          "source": "Albertsons Companies product API — Albertsons",
+          "source_url": null,
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
+          "automated": true,
+          "pid": "960208423",
+          "upc": "0084886000049"
+        },
+        {
+          "price": 10.99,
+          "promo_price": 10.79,
+          "unit_price": 0.28,
+          "unit": "each",
+          "label": "GoGo squeeZ Fruit & VeggieZ Variety Pack Pear Berry - 12 - 3.2 Oz",
           "sale": true,
           "deal_type": "sale",
           "deal_ends": "2026-12-29T23:59:00",
-          "source": "Albertsons Companies product API — Albertsons",
-          "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
-          "automated": true,
-          "pid": "960481641",
-          "upc": "0084886004126"
-        },
-        {
-          "price": 15.99,
-          "promo_price": 14.99,
-          "unit_price": 0.23,
-          "unit": "each",
-          "label": "GoGo squeeZ Applesauce On The Go Apple Peach Gimme Five Variety Pack - 20-3.2 Oz",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960540685",
-          "upc": "0084886004315"
+          "pid": "960481362",
+          "upc": "0084886000255"
         },
         {
           "price": 10.49,
@@ -1448,8 +1448,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1473,28 +1473,28 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971044178",
           "upc": "0002113034818"
         },
         {
-          "price": 6.49,
+          "price": 12.99,
           "promo_price": null,
-          "unit_price": 0.65,
+          "unit_price": 12.99,
           "unit": "each",
-          "label": "Overjoyed Vanilla Mini Cupcakes - 12 Count",
+          "label": "Decorated Assorted Cupcakes With Buttercreme Icing 12 Count - Each",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971044178",
-          "upc": "0002113034818"
+          "pid": "195100144",
+          "upc": "0022214200000"
         },
         {
           "price": 9.99,
@@ -1505,8 +1505,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1530,8 +1530,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960453509",
           "upc": "0002113190553"
@@ -1547,8 +1547,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960453509",
           "upc": "0002113190553"
@@ -1562,8 +1562,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1587,8 +1587,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960163908",
           "upc": "0081166902024"
@@ -1604,8 +1604,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960163908",
           "upc": "0081166902024"
@@ -1619,8 +1619,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1644,8 +1644,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-03",
-          "observed_at": "2026-12-03T15:02:07.935Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1669,8 +1669,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970116262",
           "upc": "0002113016895"
@@ -1686,8 +1686,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970116262",
           "upc": "0002113016895"
@@ -1714,8 +1714,8 @@
           "deal_ends": "2026-12-13T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971059991",
           "upc": "0001769600061"
@@ -1731,8 +1731,8 @@
           "deal_ends": "2026-12-13T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971059991",
           "upc": "0001769600061"
@@ -1742,12 +1742,12 @@
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Jose Ole Beef & Cheese Flour Frozen Taquitos 22.5 oz",
+          "label": "Jose Ole Beef Corn Taquitos 20 oz, 20 Count (Frozen) 20 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1771,8 +1771,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "196010254",
           "upc": "0007343500004"
@@ -1788,8 +1788,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "196010254",
           "upc": "0007343500004"
@@ -1803,8 +1803,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1828,40 +1828,40 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "137050208",
           "upc": "0002113004223"
         },
         {
-          "price": 2.69,
+          "price": 7.99,
           "promo_price": null,
-          "unit_price": 0.34,
+          "unit_price": 0.25,
           "unit": "oz",
-          "label": "Lucerne Cheese Chunk Colby Jack - 8 Oz",
+          "label": "Lucerne Cheese Natural Colby Jack - 32 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970591728",
-          "upc": "0002113033011"
+          "pid": "137050170",
+          "upc": "0002113004776"
         },
         {
           "price": 2,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Kroger® Colby Jack Block Cheese 8 oz",
+          "label": "Kroger® Colby Jack Sliced Cheese 8 slices / 6 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1885,8 +1885,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1900,38 +1900,38 @@
         null,
         null,
         {
-          "price": 21.99,
-          "promo_price": 20.99,
-          "unit_price": 2.28,
+          "price": 9.99,
+          "promo_price": null,
+          "unit_price": 1.67,
           "unit": "oz",
-          "label": "Chomps Original Beef Sticks - 8-1.15 Oz",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "label": "Chomplings Original Beef 5oz Snack Sticks 6 Ct - 3 OZ",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970762026",
-          "upc": "0085001589252"
+          "pid": "970006074",
+          "upc": "0085658400486"
         },
         {
-          "price": 21.99,
-          "promo_price": 20.99,
-          "unit_price": 2.28,
+          "price": 9.99,
+          "promo_price": null,
+          "unit_price": 1.67,
           "unit": "oz",
-          "label": "Chomps Original Beef Sticks - 8-1.15 Oz",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "label": "Chomplings Original Beef 5oz Snack Sticks 6 Ct - 3 OZ",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970762026",
-          "upc": "0085001589252"
+          "pid": "970006074",
+          "upc": "0085658400486"
         },
         {
           "price": 9.49,
@@ -1942,8 +1942,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -1967,8 +1967,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960226484",
           "upc": "0001480000369"
@@ -1984,8 +1984,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960226484",
           "upc": "0001480000369"
@@ -1999,8 +1999,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-02",
-          "observed_at": "2026-12-02T10:48:06.949Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2014,38 +2014,38 @@
         null,
         null,
         {
-          "price": 6.99,
-          "promo_price": 5.99,
-          "unit_price": 0.15,
+          "price": 8.99,
+          "promo_price": 7.99,
+          "unit_price": 0.25,
           "unit": "lb",
-          "label": "Bar-S Sausage Smoked Hot Family Pack 14 Count - 40 Oz",
+          "label": "Banquet Brown N Serve Fully Cooked Original Sausage Links - 50-32 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "deal_ends": "2027-02-27T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960052993",
-          "upc": "0001590023549"
+          "pid": "960136871",
+          "upc": "0003100044110"
         },
         {
-          "price": 6.99,
-          "promo_price": 5.99,
-          "unit_price": 0.15,
+          "price": 8.99,
+          "promo_price": 7.99,
+          "unit_price": 0.25,
           "unit": "lb",
-          "label": "Bar-S Sausage Smoked Hot Family Pack 14 Count - 40 Oz",
+          "label": "Banquet Brown N Serve Fully Cooked Original Sausage Links - 50-32 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "deal_ends": "2027-02-27T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960052993",
-          "upc": "0001590023549"
+          "pid": "960136871",
+          "upc": "0003100044110"
         },
         {
           "price": 6.99,
@@ -2056,8 +2056,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2081,8 +2081,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970107100",
           "upc": "0003000065970"
@@ -2098,8 +2098,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970107100",
           "upc": "0003000065970"
@@ -2113,8 +2113,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2138,8 +2138,8 @@
           "deal_ends": "2026-12-13T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960193148",
           "upc": "0060205010350"
@@ -2155,8 +2155,8 @@
           "deal_ends": "2026-12-13T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960193148",
           "upc": "0060205010350"
@@ -2170,8 +2170,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2195,8 +2195,8 @@
           "deal_ends": "2026-12-27T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "113300040",
           "upc": "0004144900110"
@@ -2212,23 +2212,23 @@
           "deal_ends": "2026-12-27T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "113300040",
           "upc": "0004144900110"
         },
         {
-          "price": 3.49,
-          "promo_price": 2.99,
+          "price": 7.99,
+          "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Krusteaz® Buttermilk Pancake & Waffle Mix 32 oz",
-          "sale": true,
-          "deal_type": "promo",
+          "label": "Krusteaz Buttermilk Pancake & Waffle Mix 5 lb",
+          "sale": false,
+          "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2242,38 +2242,38 @@
         null,
         null,
         {
-          "price": 9.99,
+          "price": 59.99,
           "promo_price": null,
-          "unit_price": 9.99,
+          "unit_price": 59.99,
           "unit": "each",
-          "label": "Deli Fried Chicken Mixed 8 Piece Hot - Each",
+          "label": "Deli Mixed Fried Chicken 50 Piece Hot - Each",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970028885",
-          "upc": "0021343700000"
+          "pid": "970028838",
+          "upc": "0021374700000"
         },
         {
-          "price": 8.99,
+          "price": 59.99,
           "promo_price": null,
-          "unit_price": 8.99,
+          "unit_price": 59.99,
           "unit": "each",
-          "label": "Fried Chicken Dark 8 Piece Hot - Each",
+          "label": "Deli Mixed Fried Chicken 50 Piece Hot - Each",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970029151",
-          "upc": "0021347300000"
+          "pid": "970028838",
+          "upc": "0021374700000"
         },
         null
       ]
@@ -2287,21 +2287,21 @@
         null,
         null,
         {
-          "price": 9.99,
+          "price": 59.99,
           "promo_price": null,
-          "unit_price": 9.99,
+          "unit_price": 59.99,
           "unit": "lb",
-          "label": "Deli Fried Chicken Mixed 8 Piece Hot - Each",
+          "label": "Deli Mixed Fried Chicken 50 Piece Hot - Each",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970028885",
-          "upc": "0021343700000"
+          "pid": "970028838",
+          "upc": "0021374700000"
         },
         {
           "price": 13.97,
@@ -2314,8 +2314,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971285562",
           "upc": "0020786500000"
@@ -2329,8 +2329,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2354,8 +2354,8 @@
           "deal_ends": "2027-02-27T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960279886",
           "upc": "0004400005296"
@@ -2371,8 +2371,8 @@
           "deal_ends": "2027-02-27T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960279886",
           "upc": "0004400005296"
@@ -2386,8 +2386,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2472,8 +2472,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971206056",
           "upc": "0002113035283"
@@ -2489,8 +2489,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971206056",
           "upc": "0002113035283"
@@ -2525,8 +2525,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970035319",
           "upc": "0007794800906"
@@ -2542,8 +2542,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970035319",
           "upc": "0007794800906"
@@ -2557,8 +2557,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2590,8 +2590,8 @@
           "deal_ends": "2026-12-06T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960169763",
           "upc": "0005210003491"
@@ -2607,8 +2607,8 @@
           "deal_ends": "2026-12-06T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960169763",
           "upc": "0005210003491"
@@ -2618,12 +2618,12 @@
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "ORIGINAL TACO SEASONING - KROGER - 1 OZ 1 oz",
+          "label": "Original Taco Seasoning - Kroger - 1 Oz 1 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2655,8 +2655,8 @@
           "deal_ends": "2026-12-30T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960443136",
           "upc": "0089470001043"
@@ -2672,23 +2672,23 @@
           "deal_ends": "2026-12-30T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960443136",
           "upc": "0089470001043"
         },
         {
-          "price": 6.79,
+          "price": 6.29,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Chobani® Whole Milk Greek Yogurt Plain 32oz 32 oz",
+          "label": "Simple Truth® Vanilla Whole Milk Greek Yogurt Pouches 4 ct / 3.5 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2720,8 +2720,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960208423",
           "upc": "0084886000049"
@@ -2737,8 +2737,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960208423",
           "upc": "0084886000049"
@@ -2752,8 +2752,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2785,8 +2785,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184570068",
           "upc": "0048457006801"
@@ -2802,8 +2802,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184570068",
           "upc": "0048457006801"
@@ -2817,8 +2817,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2850,8 +2850,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184100014",
           "upc": "0048410001401"
@@ -2867,8 +2867,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184100014",
           "upc": "0048410001401"
@@ -2882,8 +2882,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2907,8 +2907,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960248107",
           "upc": "0073891202241"
@@ -2924,8 +2924,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960248107",
           "upc": "0073891202241"
@@ -2939,8 +2939,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -2990,8 +2990,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971102466",
           "upc": "0007774527677"
@@ -3007,8 +3007,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971102466",
           "upc": "0007774527677"
@@ -3035,8 +3035,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971408161",
           "upc": "0001708287400"
@@ -3052,8 +3052,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971408161",
           "upc": "0001708287400"
@@ -3067,8 +3067,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3131,38 +3131,38 @@
         },
         null,
         {
-          "price": 8.99,
-          "promo_price": 6.99,
-          "unit_price": 0.13,
+          "price": 12.99,
+          "promo_price": 9.49,
+          "unit_price": 0.06,
           "unit": "each",
-          "label": "Dixie Everyday Paper Plates Printed 10 1/16 Inch - 54 Count",
+          "label": "Dixie Everyday Paper Plates Printed 8 1/2 Inch - 154 Count",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-08T23:59:00",
+          "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960309211",
-          "upc": "0004200015715"
+          "pid": "960189398",
+          "upc": "0004200015717"
         },
         {
-          "price": 8.99,
-          "promo_price": 6.99,
-          "unit_price": 0.13,
+          "price": 12.99,
+          "promo_price": 9.49,
+          "unit_price": 0.06,
           "unit": "each",
-          "label": "Dixie Everyday Paper Plates Printed 10 1/16 Inch - 54 Count",
+          "label": "Dixie Everyday Paper Plates Printed 8 1/2 Inch - 154 Count",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-08T23:59:00",
+          "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960309211",
-          "upc": "0004200015715"
+          "pid": "960189398",
+          "upc": "0004200015717"
         },
         {
           "price": 7.29,
@@ -3173,8 +3173,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3208,8 +3208,8 @@
           "deal_ends": "2026-12-29T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970569814",
           "upc": "0002840073742"
@@ -3225,8 +3225,8 @@
           "deal_ends": "2026-12-29T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970569814",
           "upc": "0002840073742"
@@ -3240,8 +3240,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3275,28 +3275,28 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971307777",
           "upc": "0085004632183"
         },
         {
-          "price": 12.99,
-          "promo_price": 10.99,
-          "unit_price": 0.73,
+          "price": 6.49,
+          "promo_price": null,
+          "unit_price": 0.41,
           "unit": "oz",
-          "label": "Quaker Rice Crisps Sweet And Savory Mix Variety Pack  - 15 Count",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "label": "Rice Krispies Treats Crispy Marshmallow Squares Variety Pack Kids Snacks 16 Count - 12.1 Oz",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-10-07",
-          "observed_at": "2026-10-07T18:56:25.978Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "970885304",
-          "upc": "0003000057840"
+          "pid": "970125119",
+          "upc": "0003800026969"
         },
         null
       ]
@@ -3330,8 +3330,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "195150023",
           "upc": "0022822700000"
@@ -3347,8 +3347,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "195150023",
           "upc": "0022822700000"
@@ -3358,12 +3358,12 @@
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Bakery Fresh Chocolate Chip Muffins 4 ct / 3.75 oz",
+          "label": "Bakery Fresh Double Chocolate Chip Muffins 4 ct / 15 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3387,8 +3387,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184040158",
           "upc": "0048404007501"
@@ -3404,8 +3404,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184040071",
           "upc": "0048404007201"
@@ -3419,8 +3419,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3458,8 +3458,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960525704",
           "upc": "0002113004552"
@@ -3475,8 +3475,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960525704",
           "upc": "0002113004552"
@@ -3490,8 +3490,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3515,8 +3515,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960021862",
           "upc": "0002113098096"
@@ -3532,8 +3532,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960021862",
           "upc": "0002113098096"
@@ -3547,8 +3547,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3572,8 +3572,8 @@
           "deal_ends": "2026-12-22T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960134623",
           "upc": "0007342001614"
@@ -3589,8 +3589,8 @@
           "deal_ends": "2026-12-22T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960134623",
           "upc": "0007342001614"
@@ -3604,8 +3604,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3629,8 +3629,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960434389",
           "upc": "0085997700527"
@@ -3646,8 +3646,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960434389",
           "upc": "0085997700527"
@@ -3661,8 +3661,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3686,8 +3686,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960284451",
           "upc": "0020780500000"
@@ -3703,8 +3703,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960284451",
           "upc": "0020780500000"
@@ -3718,8 +3718,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3747,21 +3747,21 @@
           "automated": false
         },
         {
-          "price": 10.49,
-          "promo_price": 9.99,
-          "unit_price": 0.25,
+          "price": 13.49,
+          "promo_price": null,
+          "unit_price": 8.99,
           "unit": "lb",
-          "label": "Signature Select/Farms Chicken Thighs Boneless Skinless Frozen - 40 Oz",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2027-01-05T23:59:00",
+          "label": "O Organics Boneless Skinless Chicken Thighs - 1.5 Lb",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960151172",
-          "upc": "0002113021055"
+          "pid": "188300172",
+          "upc": "0026061900000"
         },
         {
           "price": 13.49,
@@ -3774,23 +3774,23 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188300172",
           "upc": "0026061900000"
         },
         {
-          "price": 3.99,
+          "price": 4.49,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Heritage Farm® Boneless Skinless Chicken Thighs 1 lb",
+          "label": "Tyson® All Natural Fresh Boneless Skinless Chicken Thighs 1 lb",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3828,8 +3828,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-03",
-          "observed_at": "2026-12-03T15:02:07.935Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960233350",
           "upc": "0020581900000"
@@ -3860,8 +3860,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3889,38 +3889,38 @@
           "automated": false
         },
         {
-          "price": 5.99,
+          "price": 7.49,
           "promo_price": null,
-          "unit_price": 0.37,
+          "unit_price": 0.47,
           "unit": "lb",
-          "label": "Signature Select 93% Lean 7% Fat Ground Turkey - 16 oz",
+          "label": "Jennie-O 93% Lean 7% Fat Ground Turkey - 16 oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960514370",
-          "upc": "0002113015833"
+          "pid": "960138390",
+          "upc": "0004222230200"
         },
         {
-          "price": 5.99,
+          "price": 7.49,
           "promo_price": null,
-          "unit_price": 0.37,
+          "unit_price": 0.47,
           "unit": "lb",
-          "label": "Signature Select 93% Lean 7% Fat Ground Turkey - 16 oz",
+          "label": "Jennie-O 93% Lean 7% Fat Ground Turkey - 16 oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960514370",
-          "upc": "0002113015833"
+          "pid": "960138390",
+          "upc": "0004222230200"
         },
         {
           "price": 5.99,
@@ -3931,8 +3931,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -3960,21 +3960,21 @@
           "automated": false
         },
         {
-          "price": 17.99,
+          "price": 9.49,
           "promo_price": null,
-          "unit_price": 0.37,
+          "unit_price": 0.59,
           "unit": "oz",
-          "label": "Signature SELECT Hickory Smoked Thick Cut Bacon Value Pack - 48 Oz",
+          "label": "Oscar Mayer Naturally Hardwood Smoked Bacon - 16 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "188560212",
-          "upc": "0002113015828"
+          "pid": "188560115",
+          "upc": "0004470001988"
         },
         {
           "price": 17.99,
@@ -3987,8 +3987,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188560212",
           "upc": "0002113015828"
@@ -4002,8 +4002,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4027,28 +4027,28 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188250050",
           "upc": "0020335600000"
         },
         {
-          "price": 13.96,
-          "promo_price": null,
-          "unit_price": 3.49,
+          "price": 8.99,
+          "promo_price": 7.49,
+          "unit_price": 4.99,
           "unit": "lb",
-          "label": "Assorted Pork Loin Chops Value Pack - 4 Lb",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Signature SELECT Boneless Pork Top Loin Chops - 1.5 Lb",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "188250050",
-          "upc": "0020335600000"
+          "pid": "188260029",
+          "upc": "0020332800000"
         },
         {
           "price": 4,
@@ -4059,8 +4059,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4098,8 +4098,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "288250001",
           "upc": "0020318800000"
@@ -4115,8 +4115,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "188250012",
           "upc": "0020318900000"
@@ -4130,8 +4130,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4159,6 +4159,23 @@
           "automated": false
         },
         {
+          "price": 11.99,
+          "promo_price": null,
+          "unit_price": 11.99,
+          "unit": "lb",
+          "label": "Beef Petite Sirloin Steak USDA Choice - 1 Lb",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
+          "source": "Albertsons Companies product API — Albertsons",
+          "source_url": null,
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
+          "automated": true,
+          "pid": "960109445",
+          "upc": "0020221500000"
+        },
+        {
           "price": 38.47,
           "promo_price": null,
           "unit_price": 10.99,
@@ -4167,30 +4184,13 @@
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
-          "source": "Albertsons Companies product API — Albertsons",
+          "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960109446",
           "upc": "0020221600000"
-        },
-        {
-          "price": 20.99,
-          "promo_price": 13.49,
-          "unit_price": 8.99,
-          "unit": "lb",
-          "label": "USDA Choice Beef Top Sirloin Steak Boneless - 1.5 Lb",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-15T23:59:00",
-          "source": "Albertsons Companies product API — Safeway",
-          "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
-          "automated": true,
-          "pid": "188020014",
-          "upc": "0020219600000"
         },
         {
           "price": 10.99,
@@ -4201,8 +4201,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4240,8 +4240,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960109081",
           "upc": "0020195600000"
@@ -4257,8 +4257,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960109081",
           "upc": "0020195600000"
@@ -4272,8 +4272,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4297,8 +4297,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970576377",
           "upc": "0027748200000"
@@ -4314,8 +4314,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970576377",
           "upc": "0027748200000"
@@ -4329,8 +4329,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4368,8 +4368,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960273951",
           "upc": "0002113003234"
@@ -4385,8 +4385,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960273951",
           "upc": "0002113003234"
@@ -4400,8 +4400,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4439,8 +4439,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010246",
           "upc": "0002113007067"
@@ -4456,8 +4456,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010246",
           "upc": "0002113007067"
@@ -4471,8 +4471,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4496,8 +4496,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010449",
           "upc": "0002113007066"
@@ -4513,8 +4513,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136010449",
           "upc": "0002113007066"
@@ -4528,8 +4528,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4561,34 +4561,34 @@
           "promo_price": null,
           "unit_price": 0.34,
           "unit": "oz",
-          "label": "Lucerne Cheese Shredded Medium Cheddar - 8 Oz",
+          "label": "Lucerne Cheese Sharp Cheddar - 8 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "137050432",
-          "upc": "0002113004275"
+          "pid": "137050115",
+          "upc": "0002113004762"
         },
         {
           "price": 2.69,
           "promo_price": null,
           "unit_price": 0.34,
           "unit": "oz",
-          "label": "Lucerne Cheese Shredded Medium Cheddar - 8 Oz",
+          "label": "Lucerne Cheese Sharp Cheddar - 8 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "137050432",
-          "upc": "0002113004275"
+          "pid": "137050115",
+          "upc": "0002113004762"
         },
         {
           "price": 3.69,
@@ -4599,8 +4599,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4638,8 +4638,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "237050733",
           "upc": "0002113004259"
@@ -4655,8 +4655,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "237050733",
           "upc": "0002113004259"
@@ -4670,8 +4670,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4699,38 +4699,38 @@
           "automated": false
         },
         {
-          "price": 3.99,
-          "promo_price": null,
-          "unit_price": 0.5,
+          "price": 2.49,
+          "promo_price": 1.99,
+          "unit_price": 0.25,
           "unit": "oz",
-          "label": "Philadelphia Original Cream Cheese - 8 Oz",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Lucerne Cream Cheese - 8 Oz",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2027-02-23T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "137100654",
-          "upc": "0002100061223"
+          "pid": "137100658",
+          "upc": "0002113004380"
         },
         {
-          "price": 3.99,
-          "promo_price": null,
-          "unit_price": 0.5,
+          "price": 2.49,
+          "promo_price": 1.99,
+          "unit_price": 0.25,
           "unit": "oz",
-          "label": "Philadelphia Original Cream Cheese - 8 Oz",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Lucerne Cream Cheese - 8 Oz",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2027-02-23T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "137100654",
-          "upc": "0002100061223"
+          "pid": "137100658",
+          "upc": "0002113004380"
         },
         {
           "price": 3.49,
@@ -4741,8 +4741,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4766,8 +4766,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136450055",
           "upc": "0002113007108"
@@ -4783,8 +4783,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "136450055",
           "upc": "0002113007108"
@@ -4798,8 +4798,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4823,8 +4823,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960094483",
           "upc": "0007225001137"
@@ -4840,23 +4840,23 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960094483",
           "upc": "0007225001137"
         },
         {
-          "price": 2.79,
+          "price": 2.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Wonder Classic White Bread 20 oz",
+          "label": "Sara Lee Half Loaf White Bread 12 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4880,8 +4880,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960002359",
           "upc": "0007225003706"
@@ -4897,8 +4897,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960002359",
           "upc": "0007225003706"
@@ -4912,8 +4912,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4937,8 +4937,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "117100030",
           "upc": "0001600010610"
@@ -4954,8 +4954,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "117100030",
           "upc": "0001600010610"
@@ -4969,8 +4969,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -4984,21 +4984,21 @@
         null,
         null,
         {
-          "price": 5.49,
-          "promo_price": 4.99,
-          "unit_price": 1.25,
+          "price": 3.99,
+          "promo_price": 3.79,
+          "unit_price": 0.95,
           "unit": "lb",
-          "label": "C&H Premium Pure Cane Granulated Sugar Bag - 4 Lb",
+          "label": "Signature SELECT Granulated Sugar - 4 Lb (Packaging May Vary)",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-15T23:59:00",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960041234",
-          "upc": "0001580003062"
+          "pid": "960041240",
+          "upc": "0002113025006"
         },
         {
           "price": 3.99,
@@ -5011,8 +5011,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960041240",
           "upc": "0002113025006"
@@ -5026,8 +5026,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5051,8 +5051,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "126150019",
           "upc": "0002113050202"
@@ -5068,8 +5068,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "126150019",
           "upc": "0002113050202"
@@ -5083,8 +5083,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5122,8 +5122,8 @@
           "deal_ends": "2026-12-29T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "128200289",
           "upc": "0007680828008"
@@ -5139,8 +5139,8 @@
           "deal_ends": "2026-12-29T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "128200289",
           "upc": "0007680828008"
@@ -5154,8 +5154,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5193,8 +5193,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "128350149",
           "upc": "0004112907782"
@@ -5210,8 +5210,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "128350185",
           "upc": "0002113049341"
@@ -5225,8 +5225,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5264,8 +5264,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "204100011",
           "upc": "0005150025516"
@@ -5281,8 +5281,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "204100011",
           "upc": "0005150025516"
@@ -5296,8 +5296,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5335,8 +5335,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960120424",
           "upc": "0004180050150"
@@ -5352,8 +5352,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "104050190",
           "upc": "0002113046247"
@@ -5367,8 +5367,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5424,8 +5424,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5439,38 +5439,38 @@
         null,
         null,
         {
-          "price": 6.99,
-          "promo_price": 6.49,
-          "unit_price": 0.15,
+          "price": 5.49,
+          "promo_price": 3.49,
+          "unit_price": 0.44,
           "unit": "oz",
-          "label": "Quaker Old Fashioned Oats Whole Grain Rolled Oats Oatmeal - 42 Oz",
+          "label": "Quaker Instant Oatmeal Maple & Brown Sugar Packet 8 Count - 12.1 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-26T23:59:00",
+          "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "111050070",
-          "upc": "0003000001040"
+          "pid": "960434094",
+          "upc": "0003000056728"
         },
         {
-          "price": 6.99,
-          "promo_price": 6.49,
-          "unit_price": 0.15,
+          "price": 5.49,
+          "promo_price": 3.49,
+          "unit_price": 0.44,
           "unit": "oz",
-          "label": "Quaker Old Fashioned Oats Whole Grain Rolled Oats Oatmeal - 42 Oz",
+          "label": "Quaker Instant Oatmeal Maple & Brown Sugar Packet 8 Count - 12.1 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-26T23:59:00",
+          "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "111050070",
-          "upc": "0003000001040"
+          "pid": "960434094",
+          "upc": "0003000056728"
         },
         {
           "price": 3.29,
@@ -5481,8 +5481,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5506,8 +5506,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5535,38 +5535,38 @@
           "automated": false
         },
         {
-          "price": 1.69,
+          "price": 0.99,
           "promo_price": null,
-          "unit_price": 0.11,
+          "unit_price": 0.07,
           "unit": "oz",
-          "label": "Bush's Black Beans - 15 Oz",
+          "label": "Signature SELECT Beans Black - 15 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "124150102",
-          "upc": "0003940001880"
+          "pid": "960009146",
+          "upc": "0002113034117"
         },
         {
-          "price": 1.69,
+          "price": 0.99,
           "promo_price": null,
-          "unit_price": 0.11,
+          "unit_price": 0.07,
           "unit": "oz",
-          "label": "Bush's Black Beans - 15 Oz",
+          "label": "Signature SELECT Beans Black - 15 Oz",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "124150102",
-          "upc": "0003940001880"
+          "pid": "960009146",
+          "upc": "0002113034117"
         },
         {
           "price": 1,
@@ -5577,8 +5577,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5616,8 +5616,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "124150009",
           "upc": "0002113034103"
@@ -5633,8 +5633,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "124150009",
           "upc": "0002113034103"
@@ -5648,8 +5648,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5673,8 +5673,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5730,8 +5730,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5745,38 +5745,38 @@
         null,
         null,
         {
-          "price": 4.99,
-          "promo_price": 4.69,
-          "unit_price": 0.1,
+          "price": 3.49,
+          "promo_price": 2.69,
+          "unit_price": 0.11,
           "unit": "floz",
-          "label": "Signature SELECT Oil Vegetable Pure - 48 Fl. Oz.",
+          "label": "Signature SELECT Oil Vegetable Pure - 24 Fl. Oz.",
           "sale": true,
           "deal_type": "sale",
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "115150047",
-          "upc": "0002113051282"
+          "pid": "115150046",
+          "upc": "0002113051281"
         },
         {
-          "price": 4.99,
-          "promo_price": 4.69,
-          "unit_price": 0.1,
+          "price": 3.49,
+          "promo_price": 2.69,
+          "unit_price": 0.11,
           "unit": "floz",
-          "label": "Signature SELECT Oil Vegetable Pure - 48 Fl. Oz.",
+          "label": "Signature SELECT Oil Vegetable Pure - 24 Fl. Oz.",
           "sale": true,
           "deal_type": "sale",
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "115150047",
-          "upc": "0002113051282"
+          "pid": "115150046",
+          "upc": "0002113051281"
         },
         {
           "price": 4.39,
@@ -5787,8 +5787,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5802,21 +5802,21 @@
         null,
         null,
         {
-          "price": 14.49,
-          "promo_price": 9.99,
-          "unit_price": 0.62,
+          "price": 8.99,
+          "promo_price": 6.99,
+          "unit_price": 0.41,
           "unit": "floz",
-          "label": "Pompeian Smooth Extra Virgin Olive Oil - 16 Fl. Oz.",
+          "label": "Signature SELECT Extra Virgin Olive Oil - 16.9 Fl. Oz.",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-29T23:59:00",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960141422",
-          "upc": "0007040400278"
+          "pid": "115200002",
+          "upc": "0002113051267"
         },
         {
           "price": 14.49,
@@ -5829,8 +5829,8 @@
           "deal_ends": "2026-12-29T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960141422",
           "upc": "0007040400278"
@@ -5844,8 +5844,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5883,8 +5883,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184450054",
           "upc": "0048445004401"
@@ -5900,8 +5900,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184450054",
           "upc": "0048445004401"
@@ -5915,8 +5915,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -5954,28 +5954,28 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184320033",
           "upc": "0002113098278"
         },
         {
-          "price": 1.49,
+          "price": 2.49,
           "promo_price": null,
-          "unit_price": 1.49,
+          "unit_price": 1.25,
           "unit": "lb",
-          "label": "Signature SELECT/FARMS Baby-Cut Peeled Carrots - 16 Oz",
+          "label": "Carrots Prepackaged - 2 Lb",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960053953",
-          "upc": "0002113098335"
+          "pid": "184320033",
+          "upc": "0002113098278"
         },
         {
           "price": 2.49,
@@ -5986,8 +5986,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6025,8 +6025,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184500035",
           "upc": "0002113053056"
@@ -6042,8 +6042,8 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184500035",
           "upc": "0002113053056"
@@ -6057,8 +6057,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6082,8 +6082,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184420001",
           "upc": "0048442000101"
@@ -6099,8 +6099,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184420001",
           "upc": "0048442000101"
@@ -6114,8 +6114,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6153,8 +6153,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960469903",
           "upc": "0002113098134"
@@ -6170,23 +6170,23 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960469903",
           "upc": "0002113098134"
         },
         {
-          "price": 2.29,
+          "price": 5,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Kroger® Tender Baby Spinach Bag Salad 10 oz",
+          "label": "Simple Truth Organic® Baby Spinach BIG DEAL! 16 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6224,11 +6224,11 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184070124",
-          "upc": "0078035378403"
+          "upc": "0750301951900"
         },
         {
           "price": 4.99,
@@ -6241,11 +6241,11 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184070124",
-          "upc": "0078035378403"
+          "upc": "0750301951900"
         },
         {
           "price": 4.79,
@@ -6256,8 +6256,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6281,8 +6281,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184070083",
           "upc": "0081588701026"
@@ -6298,8 +6298,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960015089",
           "upc": "0002113025073"
@@ -6313,8 +6313,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6328,38 +6328,38 @@
         null,
         null,
         {
-          "price": 10.99,
-          "promo_price": 3.99,
-          "unit_price": 0.5,
+          "price": 6.99,
+          "promo_price": null,
+          "unit_price": 1.75,
           "unit": "lb",
-          "label": "Signature  SELECT/FARMS Navel Oranges Prepacked Bag - 8 Lb",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-08T23:59:00",
+          "label": "Navel Oranges Prepacked Bag - 4 Lb",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960134749",
-          "upc": "0002113000999"
+          "pid": "184080293",
+          "upc": "0002113000998"
         },
         {
-          "price": 10.99,
-          "promo_price": 3.99,
-          "unit_price": 0.5,
+          "price": 6.99,
+          "promo_price": null,
+          "unit_price": 1.75,
           "unit": "lb",
-          "label": "Signature  SELECT/FARMS Navel Oranges Prepacked Bag - 8 Lb",
-          "sale": true,
-          "deal_type": "sale",
-          "deal_ends": "2026-12-08T23:59:00",
+          "label": "Navel Oranges Prepacked Bag - 4 Lb",
+          "sale": false,
+          "deal_type": "regular",
+          "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960134749",
-          "upc": "0002113000999"
+          "pid": "184080293",
+          "upc": "0002113000998"
         },
         {
           "price": 5,
@@ -6370,8 +6370,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6409,8 +6409,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960513482",
           "upc": "0002113010537"
@@ -6426,8 +6426,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960513482",
           "upc": "0002113010537"
@@ -6441,8 +6441,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6474,34 +6474,34 @@
           "promo_price": null,
           "unit_price": 4.99,
           "unit": "each",
-          "label": "Fresh Cut Sliced Bell Peppers - 8 Oz",
+          "label": "Signature Select Rainbow Bell Peppers 3 Ct - 3 CT",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960131566",
-          "upc": "0024212600000"
+          "pid": "971438122",
+          "upc": "0002113040303"
         },
         {
-          "price": 4.99,
+          "price": 5.49,
           "promo_price": null,
-          "unit_price": 4.99,
+          "unit_price": 5.49,
           "unit": "each",
-          "label": "Signature Select Rainbow Bell Peppers 3 Ct - 3 CT",
+          "label": "Bell Peppers Prepacked - 3 Count",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971438122",
-          "upc": "0002113040303"
+          "pid": "960048205",
+          "upc": "0005783600004"
         },
         {
           "price": 0.79,
@@ -6512,8 +6512,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6551,8 +6551,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184360021",
           "upc": "0048436002101"
@@ -6568,8 +6568,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "184360021",
           "upc": "0048436002101"
@@ -6583,8 +6583,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6608,8 +6608,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147010060",
           "upc": "0002113009021"
@@ -6625,8 +6625,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147010060",
           "upc": "0002113009021"
@@ -6640,8 +6640,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6665,8 +6665,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147010061",
           "upc": "0002113009029"
@@ -6682,8 +6682,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147010061",
           "upc": "0002113009029"
@@ -6697,8 +6697,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6722,8 +6722,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147100084",
           "upc": "0002113009042"
@@ -6739,8 +6739,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147100084",
           "upc": "0002113009042"
@@ -6754,8 +6754,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6770,37 +6770,37 @@
         null,
         {
           "price": 6.99,
-          "promo_price": 5.49,
-          "unit_price": 0.31,
+          "promo_price": 4.99,
+          "unit_price": 0.2,
           "unit": "oz",
-          "label": "Red Baron Pizza Brick Oven Crust Pepperoni - 17.89 Oz",
+          "label": "Digiorno Pizza Rising Crust Pepperoni  - 24.7 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-28T23:59:00",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960131004",
-          "upc": "0007218063811"
+          "pid": "970885492",
+          "upc": "0007192182379"
         },
         {
           "price": 6.99,
-          "promo_price": 5.49,
-          "unit_price": 0.31,
+          "promo_price": 4.99,
+          "unit_price": 0.2,
           "unit": "oz",
-          "label": "Red Baron Pizza Brick Oven Crust Pepperoni - 17.89 Oz",
+          "label": "Digiorno Pizza Rising Crust Pepperoni  - 24.7 Oz",
           "sale": true,
           "deal_type": "sale",
-          "deal_ends": "2026-12-28T23:59:00",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960131004",
-          "upc": "0007218063811"
+          "pid": "970885492",
+          "upc": "0007192182379"
         },
         {
           "price": 4.99,
@@ -6811,8 +6811,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6836,8 +6836,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147150021",
           "upc": "0001312001417"
@@ -6853,23 +6853,23 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "147150021",
           "upc": "0001312001417"
         },
         {
-          "price": 4.79,
+          "price": 3.29,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Ore-Ida Extra Crispy Crinkles Crinkle-Cut Frozen French Fries 26 oz",
+          "label": "Kroger® Frozen French Fries 32 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -6887,34 +6887,34 @@
           "promo_price": 3.79,
           "unit_price": 2.53,
           "unit": "floz",
-          "label": "Signature SELECT Ice Cream Rocky Road - 1.50 Quart",
+          "label": "Signature SELECT Mint Chocolate Cookie Crumble Ice Cream - 1.5 Quart",
           "sale": true,
           "deal_type": "sale",
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "142100645",
-          "upc": "0002113008802"
+          "pid": "960051382",
+          "upc": "0002113009200"
         },
         {
           "price": 4.99,
           "promo_price": 3.79,
           "unit_price": 2.53,
           "unit": "floz",
-          "label": "Signature SELECT Ice Cream Rocky Road - 1.50 Quart",
+          "label": "Signature SELECT Mint Chocolate Cookie Crumble Ice Cream - 1.5 Quart",
           "sale": true,
           "deal_type": "sale",
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "142100645",
-          "upc": "0002113008802"
+          "pid": "960051382",
+          "upc": "0002113009200"
         },
         {
           "price": 3.19,
@@ -6950,8 +6950,8 @@
           "deal_ends": "2026-12-28T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "127101868",
           "upc": "0007373100415"
@@ -6967,8 +6967,8 @@
           "deal_ends": "2026-12-28T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "127101868",
           "upc": "0007373100415"
@@ -6982,8 +6982,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7007,28 +7007,28 @@
           "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "127100031",
           "upc": "0004156514016"
         },
         {
-          "price": 5.99,
-          "promo_price": null,
-          "unit_price": 0.4,
+          "price": 3.99,
+          "promo_price": 2.99,
+          "unit_price": 0.19,
           "unit": "oz",
-          "label": "Casa Sanchez Medium Roja Salsa - 15 Oz",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Pace Chunky Mild Salsa - 16 Oz",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2026-12-08T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960072458",
-          "upc": "0007873200413"
+          "pid": "127100031",
+          "upc": "0004156514016"
         },
         {
           "price": 4.99,
@@ -7039,8 +7039,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7054,38 +7054,38 @@
         null,
         null,
         {
-          "price": 13.99,
-          "promo_price": null,
-          "unit_price": 1.17,
+          "price": 9.99,
+          "promo_price": 6.99,
+          "unit_price": 0.58,
           "unit": "oz",
-          "label": "Boyers Coffee Coffee Ground Light Roast Denver Blend - 12 Oz",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Signature SELECT Coffee Ground Medium Roasted Kona Blend - 12 Oz",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960219823",
-          "upc": "0079011113747"
+          "pid": "119010022",
+          "upc": "0002113045269"
         },
         {
-          "price": 13.99,
-          "promo_price": null,
-          "unit_price": 1.17,
+          "price": 9.99,
+          "promo_price": 6.99,
+          "unit_price": 0.58,
           "unit": "oz",
-          "label": "Boyers Coffee Coffee Ground Light Roast Denver Blend - 12 Oz",
-          "sale": false,
-          "deal_type": "regular",
-          "deal_ends": null,
+          "label": "Signature SELECT Coffee Ground Medium Roasted Kona Blend - 12 Oz",
+          "sale": true,
+          "deal_type": "sale",
+          "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "960219823",
-          "upc": "0079011113747"
+          "pid": "119010022",
+          "upc": "0002113045269"
         },
         {
           "price": 6,
@@ -7096,8 +7096,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7121,8 +7121,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "971288985",
           "upc": "0002500013678"
@@ -7138,8 +7138,8 @@
           "deal_ends": "2027-01-05T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960484250",
           "upc": "0002113009525"
@@ -7153,8 +7153,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7178,8 +7178,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "108051305",
           "upc": "0007800008216"
@@ -7195,8 +7195,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "108051305",
           "upc": "0007800008216"
@@ -7210,8 +7210,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7235,8 +7235,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970581643",
           "upc": "0003040079397"
@@ -7252,23 +7252,23 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970581643",
           "upc": "0003040079397"
         },
         {
-          "price": 16.99,
+          "price": 12.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "roll",
-          "label": "Charmin Ultra Soft Toilet Paper 12 Mega Rolls 12 rolls",
+          "label": "Kroger® Ultra Soft Toilet Paper Mega Roll 12 rolls",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7292,8 +7292,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960155610",
           "upc": "0002113026190"
@@ -7309,8 +7309,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960155610",
           "upc": "0002113026190"
@@ -7324,8 +7324,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7349,8 +7349,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970591102",
           "upc": "0002113030322"
@@ -7366,8 +7366,8 @@
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "970591102",
           "upc": "0002113030322"
@@ -7381,8 +7381,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7396,38 +7396,38 @@
         null,
         null,
         {
-          "price": 18.99,
+          "price": 13.99,
           "promo_price": null,
-          "unit_price": 0.13,
+          "unit_price": 0.1,
           "unit": "floz",
-          "label": "Gain He 2 In 1 Liquid Laundry Detergent Plus Odor Defense, Super Fresh Blast - 144 Fl. Oz.",
+          "label": "ARM & HAMMER Clean Burst 140 Loads Liquid Laundry Detergent - 140 Fl. Oz.",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971208595",
-          "upc": "0003077219120"
+          "pid": "970508134",
+          "upc": "0003320000287"
         },
         {
-          "price": 18.99,
+          "price": 13.99,
           "promo_price": null,
-          "unit_price": 0.13,
+          "unit_price": 0.1,
           "unit": "floz",
-          "label": "Gain He 2 In 1 Liquid Laundry Detergent Plus Odor Defense, Super Fresh Blast - 144 Fl. Oz.",
+          "label": "ARM & HAMMER Clean Burst 140 Loads Liquid Laundry Detergent - 140 Fl. Oz.",
           "sale": false,
           "deal_type": "regular",
           "deal_ends": null,
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
-          "pid": "971208595",
-          "upc": "0003077219120"
+          "pid": "970508134",
+          "upc": "0003320000287"
         },
         {
           "price": 20.99,
@@ -7438,8 +7438,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
@@ -7463,8 +7463,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Albertsons",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960154212",
           "upc": "0001258778459"
@@ -7480,8 +7480,8 @@
           "deal_ends": "2026-12-15T23:59:00",
           "source": "Albertsons Companies product API — Safeway",
           "source_url": null,
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true,
           "pid": "960154212",
           "upc": "0001258778459"
@@ -7495,8 +7495,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-04",
-          "observed_at": "2026-12-04T20:47:42.374Z",
+          "observed": "2026-12-05",
+          "observed_at": "2026-12-05T20:27:02.447Z",
           "automated": true
         }
       ]
