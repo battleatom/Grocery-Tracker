@@ -1,124 +1,124 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-12-08T01:57:45.628Z",
+    "updated_at": "2026-12-08T23:31:11.191Z",
     "note": "Publicly verifiable store deals. Personalized account-only offers are tracked by type but cannot be assumed available to every shopper.",
     "source_checks": [
       {
         "source": "Thunderbit / Sam's Club",
         "status": 402,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "error": "insufficient_credits"
       },
       {
         "source": "Thunderbit / Walmart",
         "status": 402,
-        "checked_at": "2026-12-08T01:57:45.628Z"
+        "checked_at": "2026-12-08T23:31:11.191Z"
       },
       {
         "source": "ScrapeOps / Walmart",
         "status": 403,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "attempted": 1,
+        "matched": 0
+      },
+      {
+        "source": "Open Prices",
+        "status": 200,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "nearby_rows": 0,
         "matched": 0
       },
       {
         "source": "Flipp/Wishabi Farmington",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "flyers": 4,
-        "items": 687,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "flyers": 6,
+        "items": 1176,
         "deals": {
-          "Safeway": 311,
-          "Albertsons": 311,
+          "Safeway": 528,
+          "Albertsons": 528,
           "Walmart": 0
         }
       },
       {
-        "source": "Open Prices",
-        "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "nearby_rows": 0,
-        "matched": 0
-      },
-      {
-        "source": "Sam's Club",
-        "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "blocked": true
-      },
-      {
         "source": "Flipp/Wishabi NM 87101",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "flyers": 1,
-        "items": 278,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "flyers": 2,
+        "items": 558,
         "deals": {
           "Safeway": 0,
-          "Albertsons": 248,
+          "Albertsons": 495,
           "Walmart": 0
         }
       },
       {
         "source": "Flipp/Wishabi NM 87501",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "flyers": 1,
-        "items": 278,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "flyers": 2,
+        "items": 558,
         "deals": {
           "Safeway": 0,
-          "Albertsons": 248,
+          "Albertsons": 495,
+          "Walmart": 0
+        }
+      },
+      {
+        "source": "Sam's Club",
+        "status": 200,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "blocked": true
+      },
+      {
+        "source": "Flipp/Wishabi NM 88001",
+        "status": 200,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "flyers": 3,
+        "items": 529,
+        "deals": {
+          "Safeway": 0,
+          "Albertsons": 461,
           "Walmart": 0
         }
       },
       {
         "source": "Walmart",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "blocked": true
-      },
-      {
-        "source": "Flipp/Wishabi NM 88001",
-        "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "flyers": 2,
-        "items": 312,
-        "deals": {
-          "Safeway": 0,
-          "Albertsons": 278,
-          "Walmart": 0
-        }
       },
       {
         "source": "Flipp/Wishabi NM 88201",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
-        "flyers": 1,
-        "items": 278,
+        "checked_at": "2026-12-08T23:31:11.191Z",
+        "flyers": 2,
+        "items": 557,
         "deals": {
           "Safeway": 0,
-          "Albertsons": 248,
+          "Albertsons": 495,
           "Walmart": 0
         }
       },
       {
         "source": "Safeway product API",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "store_id": "2004",
         "searched": 121,
-        "matched": 112
+        "matched": 111
       },
       {
         "source": "Kroger API / Smith's",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "location_id": "70600409"
       },
       {
         "source": "Albertsons product API",
         "status": 200,
-        "checked_at": "2026-12-08T01:57:45.628Z",
+        "checked_at": "2026-12-08T23:31:11.191Z",
         "store_id": "824",
         "searched": 121,
         "matched": 113
@@ -2634,6 +2634,2476 @@
           "type": "weekly_ad",
           "source": "Flipp/Wishabi",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248092?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Smoked Gouda Pimento Spread",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Brown Sugar Acorn Squash",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Daisy Sour Cream 24 oz. or Dips 16 oz.",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Johnsonville Hot Dogs or Smoked Sausage",
+          "price": 3.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "12 Cutout Cookies",
+          "price": 6.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Florida's Natural Orange Juice",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Dole Premium Salad Kits with Dressing",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Spicy Hatch Green Chile Salsa or Pico De Gallo",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Wholly Guacamole Bowls",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Blazin Buffalo Chicken",
+          "price": 13.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "POM Wonderful Brands Pomegranate Arils",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Wonderful Brands Chocolate Covered Pistachios",
+          "price": 6.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bone-In Signature SELECT® Shank Half or Whole Ham",
+          "price": 0.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Taylor Farms Chopped Salad Kits",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Peet's or Green Mountain Coffee",
+          "price": 21.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Fresh Pears",
+          "price": 1.59,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bone-In Rack Of Pork",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Butterball® Ground Turkey",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Tilapia Fillets",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Rustik Oven Bread or Bagels",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Libby's Canned Vegetables",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Planters Peanuts",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Nature's Own Perfectly Crafted Bread and Buns",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ruffles or Doritos Chips",
+          "price": 2.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Select Brisket",
+          "price": 2.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Smithfield Anytime Favorite Quarter Ham",
+          "price": 7.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Coors, Budweiser, or Miller Lite",
+          "price": 14.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Barilla Pasta",
+          "price": 3,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Cinnamon Swirl Bread",
+          "price": 4.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Skirt Steak for Fajitas",
+          "price": 11.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Eckrich LI'L Smokies",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Salami",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Opal Apples",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Spiral Cut Ham",
+          "price": 85.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Dockside Crab or Lobster Cakes",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Chef Boyardee Skillet Meals",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ozarka or Pure Life Water",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Blue Bunny Frozen Dairy Dessert, Mini Swirl Cones and Sandwiches",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Throws",
+          "price": 15,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Christmas M&M's",
+          "price": 13.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Hershey Christmas Filled Canes",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Purex or Snuggle",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Charmin",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pepperjack Cheese",
+          "price": 9.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Open Nature® Bone-In Leg of Lamb",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pilgrim's Whole Chicken",
+          "price": 0.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Corona, Modelo, Dos Equis, Pacifico, or Sol Beer",
+          "price": 12.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Maseca Tamal, Instant Corn Flour or Nixta Masa",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Sugar",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ghirardelli Brownie Mix",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Cheez-It, Austin Crackers, or Pringles",
+          "price": 1.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Crisco Canola or Vegetable Oil",
+          "price": 4.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Apple Sauce",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Nabisco Oreo, Chips Ahoy!, Crackers, Ritz, Tate's Cookies",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gold Peak Tea or Vitaminwater",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gold Peak Tea or Vitamin Water",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Theraflu",
+          "price": 8.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Holiday Popcorn Tins",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Persil or All Free and Clear Laundry Detergent",
+          "price": 16.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "MINI GLASS CONTAINERS",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kedem Sparkling Juices",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Egg and Onion Matzo Crackers",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pepperidge Farm Turnovers",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT Pie Crust",
+          "price": 2.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Hot Tamales or Mike & Ike Theater Candy",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Delallo Bruschetta",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-31T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Sargento Shredded Cheese",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Lucerne® Butter Salted or Unsalted",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Country Crock Spread",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Open Nature Almond Milk",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gold Peak Tea",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kellogg's Giant Cereal or Kashi Cereal",
+          "price": 4.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pepsi or 7-Up",
+          "price": 12,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Coke, Dr Pepper, or Sprite",
+          "price": 14,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Tide",
+          "price": 7.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Baked Turkey",
+          "price": 85.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Fresh Mild, Spicy or Hatch Guacamole",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Columbus Sliced Salame",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Boneless Signature SELECT® Half Ham",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bush's Variety Beans",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Armour Lard Pail",
+          "price": 12.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "French's Fried Onions",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Swiss Miss Hot Chocolate",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bubly 8 Pack",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Canned Fruit",
+          "price": 3,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Duncan Hines Cake Mix or Frosting",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Overjoyed Marshmallows",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Frozen Vegetables",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Coke, Sprite or Fanta 2 Liters or Smartwater 1 Liters",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Simply Lemonade, Limeade or Minute Maid Zero Sugar Juice Drink",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Powerade",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Night Hawk Dinners and Enchiladas",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Totino's Party Pizza or Pizza Rolls",
+          "price": 3,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Simply Potatoes or Hash Browns",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Philadelphia Cream Cheese",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kinder Joy",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Advil Liqui-Gels",
+          "price": 13.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Tums",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Roll Wrap",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Centrum",
+          "price": 11.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ferrero Rocher or Collection",
+          "price": 6.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Beech-Nut Melties",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ferrero Rocher Squares",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Hershey XL or Cadbury Candy",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Holiday Toys or Games",
+          "price": 12,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pompeian Vinegars",
+          "price": 2.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Lakanto Monkfruit Sweetener",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-31T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Florida Crystals Cane Sugar",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "SMALL GLASS CONTAINER",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "MEDIUM GLASS CONTAINER",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Knorr Kosher Instant Soups",
+          "price": 2.79,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Osem Israeli Toasted Couscous",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Matzo Ball Soup",
+          "price": 7.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kedem Tea Biscuits",
+          "price": 0.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Potato Kugel Mix",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Robitussin Cough, Congestion, Flu or Sore Throat",
+          "price": 13.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Praline Parisienne Carrots",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Coca Cola 10 Pack 7.5 oz. or Monster Energy 4 Pack 11 - 16 oz.",
+          "price": 7.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature Farms® Mushrooms",
+          "price": 1.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Garden Fresh Red, Yellow or Orange Bell Peppers",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Tamales",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Fresh Signature SELECT® Potatoes",
+          "price": 3.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Waterfront BISTRO® Salmon, Tilapia, Swai or Flounder Fillets",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Celery Sticks",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Fresh Cut Vegetables",
+          "price": 3.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Boursin Spread",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Open Nature® Ground Lamb",
+          "price": 8.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Apple Juice or Cider",
+          "price": 1.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Cooking Spray",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "K-Pop Demon Hunters Collectible Toys",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Holiday Popcorn Tins",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Peppermint Candy Canes",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ferrero Rocher or Collection 12 pc",
+          "price": 6.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Christmas M&M's",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Holiday Toys or Games",
+          "price": 12,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Scotch Tape",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pangburn's Millionaires Big Box",
+          "price": 18.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Holiday Paper Party",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Throws",
+          "price": 15,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Batteries AA or AAA 8 ct.",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Spangler Candy Canes",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Roll Wrap",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ghirardelli XL Christmas Candy",
+          "price": 13.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Rubbermaid TakeAlongs",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Good Cook Divided Sheet or Baking Pan",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Huggies Baby Wipes",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Huggies Little Movers, Snugglers, Baby Dry, Pull-Ups, or Goodnites Jumbo Diapers",
+          "price": 8.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "CLIF BUILDERS Bar",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Depend or Poise",
+          "price": 11.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Handi-Foil Cake Pans",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bucked Up or Woke Pre-Workout Powder",
+          "price": 34.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gold Bond Lotion",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Garnier Fructis Shampoo or Conditioner",
+          "price": 9,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gillette or Venus Razors and Cartridges",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Lysol All Purpose Cleaner",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Colgate Total Oral Care",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Febreze Scent Booster",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Swiffer",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Lysol Disinfecting Wipes",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "CLIF Bars",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Pasta Sauce",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Rose Bouquet",
+          "price": 12,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Turkey Breast",
+          "price": 85.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Hormel Hard Salami or Pepperoni",
+          "price": 7,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Owens Sausage Links, Patties, or Rolls",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Whole Carver Ham",
+          "price": 5.79,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Snapper Fillets",
+          "price": 14.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Marble, Santa Fe, Bostique, Ex Novo",
+          "price": 17.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Oscar Mayer Deli Fresh Lunch Meat",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Carver Half Ham",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Campbell's Cream of Chicken or Mushroom Soup",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bone-In Signature SELECT® Spiral Sliced Half Ham",
+          "price": 2.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Faroe Inland Salmon Fillets",
+          "price": 17.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Waterfront BISTRO® Tempura or Coconut Shrimp",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Nestle Baking Morsels",
+          "price": 4.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kleenex",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Sensodyne Toothpaste",
+          "price": 6.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Large Navel Oranges",
+          "price": 0.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Mission Tortilla Chips",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Wright Brand Bacon",
+          "price": 7.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Salmon Fillet with Lemon Herb Butter",
+          "price": 12.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Farm Rich Breakfast",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Coke, Sprite, or Fanta",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Primal Kitchen Salad Dressings",
+          "price": 4.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Marie Callender's Cornbread Mix",
+          "price": 2.89,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pompeian Olive Oil",
+          "price": 21.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Milton's Crackers",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Kedem Grape Juice",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Chocolate Coins",
+          "price": 0.89,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Sweet Mini Carrots",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Wonderful Seedless Lemons",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Peppermint Candy Canes",
+          "price": 4,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Dandies Marshmallows",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Xochitl Chips",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "GLASS MEASURING CUP",
+          "price": 4.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "LARGE GLASS CONTAINER",
+          "price": 9.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Matzo Ball Mixes",
+          "price": 2.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Promised Land Chanukah Candles",
+          "price": 1.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Stocking Stuffers",
+          "price": 10,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Peeled and Deveined Shrimp",
+          "price": 6.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Fresh Large Avocados",
+          "price": 0.97,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Waterfront Bistro® Large Shrimp Ring with Sauce",
+          "price": 10,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Johnsonville Summer Sausage Slices or Lucerne® Party Pack Sliced Cheese",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Maple Glazed Honey Ham",
+          "price": 12.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bush's Hominy",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Broth",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Frito Lay Multipacks",
+          "price": 8.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gold Medal Flour",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Homestyle Potato Latke",
+          "price": 3.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Egg Noodles",
+          "price": 2.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Lipton Recipe Secrets Kosher Soup Mix",
+          "price": 2.69,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Osem Bamba Snack",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Beggin' Strips",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bob's Red Mill White and Whole Wheat Flour",
+          "price": 4.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Alessi Sea Salt",
+          "price": 2.99,
+          "regular_price": null,
+          "valid_from": "2026-12-04T00:00:00-05:00",
+          "valid_to": "2026-12-31T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Ghirardelli Melting Wafers",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Bob's Red Mill Almond Flour",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Guittard Chocolate Chips",
+          "price": 6.79,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Mateo's Salsa",
+          "price": 4.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Osem Chicken Soup Consomme",
+          "price": 6.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Hershey Christmas Candy",
+          "price": 8.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Skippy Peanut Butter",
+          "price": 1.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Nescafé Instant Coffee",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Signature SELECT® Whipped Topping",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Stocking Stuffers",
+          "price": 10,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Martinelli's Sparkling Cider",
+          "price": 3.79,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "MANUAL VACUUM PUMP",
+          "price": 2.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Matzo Crackers",
+          "price": 3.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Smoked Turkey",
+          "price": 85.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Open Nature® Rack of Lamb",
+          "price": 16.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Boneless Eye of Round Roast",
+          "price": 7.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Crown Royal",
+          "price": 23.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Main ST Bistro Holiday Side Dishes",
+          "price": 3.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Gebhardt Chili Powder",
+          "price": 3.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Four Sigmatic Coffee",
+          "price": 12.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Mezzetta Olives",
+          "price": 5.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "GLASS COOKWARE SET",
+          "price": 19.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Chicken Broth",
+          "price": 2.29,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Manischewitz Chanukah Decorating House",
+          "price": 18.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Barebells Protein Bars",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Always or Tampax",
+          "price": 9,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "David Protein Bar",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Premier Protein Shakes",
+          "price": 6,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Good Cook Everyday Fry Pan 2 pk.",
+          "price": 9.99,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "coupon",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pedialyte",
+          "price": 5.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Pediasure",
+          "price": 11.49,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
+        },
+        {
+          "name": "Christmas M&M's Theater",
+          "price": 5,
+          "regular_price": null,
+          "valid_from": "2026-12-09T00:00:00-05:00",
+          "valid_to": "2026-12-15T23:59:59-05:00",
+          "type": "weekly_ad",
+          "source": "Flipp/Wishabi",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8257290?locale=en-us&postal_code=88201"
         }
       ]
     },
