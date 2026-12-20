@@ -1,7 +1,7 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-12-19T17:00:45.185Z",
+    "updated_at": "2026-12-20T17:18:48.040Z",
     "mode": "verified",
     "stores": [
       "Sam's Club",
@@ -25,32 +25,32 @@
       "personalized_coupon"
     ],
     "automation": {
-      "last_run": "2026-12-19T17:00:45.185Z",
+      "last_run": "2026-12-20T17:18:48.040Z",
       "matched": 244,
       "schedule": "daily",
       "source_checks": [
         {
-          "source": "ScrapeOps / Walmart",
-          "status": 403,
-          "checked_at": "2026-12-19T17:00:45.185Z",
-          "attempted": 1,
-          "matched": 0
+          "source": "Thunderbit / Walmart",
+          "status": 402,
+          "checked_at": "2026-12-20T17:18:48.040Z"
         },
         {
           "source": "Thunderbit / Sam's Club",
           "status": 402,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "error": "insufficient_credits"
         },
         {
-          "source": "Thunderbit / Walmart",
-          "status": 402,
-          "checked_at": "2026-12-19T17:00:45.185Z"
+          "source": "ScrapeOps / Walmart",
+          "status": 403,
+          "checked_at": "2026-12-20T17:18:48.040Z",
+          "attempted": 1,
+          "matched": 0
         },
         {
           "source": "Flipp/Wishabi Farmington",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "flyers": 5,
           "items": 715,
           "deals": {
@@ -62,14 +62,14 @@
         {
           "source": "Open Prices",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "nearby_rows": 0,
           "matched": 0
         },
         {
           "source": "Flipp/Wishabi NM 87101",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "flyers": 2,
           "items": 283,
           "deals": {
@@ -81,7 +81,7 @@
         {
           "source": "Flipp/Wishabi NM 87501",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "flyers": 2,
           "items": 283,
           "deals": {
@@ -91,15 +91,9 @@
           }
         },
         {
-          "source": "Sam's Club",
-          "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
-          "blocked": true
-        },
-        {
           "source": "Flipp/Wishabi NM 88001",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "flyers": 3,
           "items": 351,
           "deals": {
@@ -111,7 +105,7 @@
         {
           "source": "Flipp/Wishabi NM 88201",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "flyers": 2,
           "items": 283,
           "deals": {
@@ -121,27 +115,33 @@
           }
         },
         {
+          "source": "Sam's Club",
+          "status": 200,
+          "checked_at": "2026-12-20T17:18:48.040Z",
+          "blocked": true
+        },
+        {
           "source": "Walmart",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "blocked": true
         },
         {
           "source": "Kroger API / Smith's",
           "status": 200,
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "location_id": "70600409"
         },
         {
           "source": "Safeway product API",
           "status": "error",
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "error": "fetch failed"
         },
         {
           "source": "Albertsons product API",
           "status": "error",
-          "checked_at": "2026-12-19T17:00:45.185Z",
+          "checked_at": "2026-12-20T17:18:48.040Z",
           "error": "fetch failed"
         }
       ],
@@ -206,16 +206,16 @@
           "upc": "0020786500000"
         },
         {
-          "price": 2.59,
-          "promo_price": 2.29,
+          "price": 4.99,
+          "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Heritage Farm® Boneless Skinless Chicken Breasts 1 lb",
-          "sale": true,
-          "deal_type": "promo",
+          "label": "Tyson® All Natural Fresh Boneless Skinless Chicken Breasts 1 lb",
+          "sale": false,
+          "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -277,16 +277,16 @@
           "upc": "0085759810025"
         },
         {
-          "price": 12,
+          "price": 6.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Kroger® 80/20 Ground Beef Patties 8 ct / 30.4 ounce",
+          "label": "Kroger® 80/20 Ground Beef Roll 1 LB 1 lb",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -342,8 +342,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -399,16 +399,16 @@
           "upc": "0002113000750"
         },
         {
-          "price": 1.99,
+          "price": 5,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Organic Large Gala Apple – Each 1 lb",
+          "label": "Simple Truth Organic® Gala Apples - 4 Pack Tray 4 ct",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -439,14 +439,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184100012",
-          "upc": "0048410001201",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.99,
@@ -458,14 +456,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184100012",
-          "upc": "0048410001201",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -476,8 +472,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -541,8 +537,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -567,8 +563,8 @@
           "source_scope": "farmington",
           "source_zip": "87401",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8278048?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         {
@@ -581,14 +577,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2027-01-05T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960131462",
-          "upc": "0024217000000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.89,
@@ -600,14 +594,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2027-01-05T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184150173",
-          "upc": "0048415030902",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.29,
@@ -618,8 +610,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -655,8 +647,8 @@
           "source_scope": "new_mexico",
           "source_zip": "88001",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265853?locale=en-us&postal_code=88001",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         null,
@@ -669,8 +661,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -726,8 +718,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -758,14 +750,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "971098948",
-          "upc": "0002370006026",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.99,
@@ -777,26 +767,24 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188660203",
-          "upc": "0007527890969",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
-          "price": 5.99,
-          "promo_price": null,
+          "price": 7.49,
+          "promo_price": 6.99,
           "unit_price": null,
           "unit": "lb",
-          "label": "Kroger® Frozen Fully Cooked Crispy Chicken Nuggets 29 oz",
-          "sale": false,
-          "deal_type": "regular",
+          "label": "Tyson Frozen Chicken Nuggets 29 oz",
+          "sale": true,
+          "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -844,16 +832,16 @@
           "upc": "0004280010953"
         },
         {
-          "price": 5.99,
+          "price": 10.49,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Totino's™ Frozen Appetizers Pepperoni Pizza Rolls™ 50 ct / 0.5 oz",
+          "label": "Totino's™ Frozen Appetizers Pepperoni Pizza Rolls™ 100 ct / 0.49 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -909,8 +897,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -933,14 +921,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960267545",
-          "upc": "0002113008283",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.99,
@@ -952,14 +938,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "138250071",
-          "upc": "0003450015136",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.29,
@@ -970,8 +954,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1008,14 +992,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "136010121",
-          "upc": "0002113007002",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.49,
@@ -1027,14 +1009,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2027-01-05T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "136010121",
-          "upc": "0002113007002",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.59,
@@ -1045,8 +1025,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1116,8 +1096,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1140,14 +1120,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188260100",
-          "upc": "0020323500000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.99,
@@ -1159,14 +1137,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188260100",
-          "upc": "0020323500000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 10,
@@ -1177,8 +1153,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1248,8 +1224,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1305,8 +1281,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1329,14 +1305,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184500035",
-          "upc": "0002113053056",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.99,
@@ -1348,14 +1322,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184500035",
-          "upc": "0002113053056",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.29,
@@ -1366,8 +1338,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1390,14 +1362,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "126400108",
-          "upc": "0002970000141",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.29,
@@ -1409,14 +1379,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "126400108",
-          "upc": "0002970000141",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.5,
@@ -1427,8 +1395,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1484,8 +1452,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1508,14 +1476,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "971317894",
-          "upc": "0002113037690",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 12.99,
@@ -1527,26 +1493,24 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "195100144",
-          "upc": "0022214200000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
-          "price": 9.99,
-          "promo_price": 8.99,
+          "price": 5,
+          "promo_price": null,
           "unit_price": null,
           "unit": "each",
-          "label": "Bakery Fresh Chocolate and White Cupcakes with Buttercreme Icing 12 ct / 24 oz",
-          "sale": true,
-          "deal_type": "promo",
+          "label": "Bakery Fresh Red Velvet Mini Cupcakes with Cream Cheese Icing 12 ct / 10 oz",
+          "sale": false,
+          "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1602,8 +1566,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1659,8 +1623,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1680,12 +1644,12 @@
           "promo_price": null,
           "unit_price": null,
           "unit": "each",
-          "label": "Deli Kitchen Buffalo Chicken Sliders 6 oz",
+          "label": "Deli Kitchen Chicken Bacon Ranch Sliders 7.5 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1708,14 +1672,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970116262",
-          "upc": "0002113016895",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 6.99,
@@ -1727,14 +1689,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970116262",
-          "upc": "0002113016895",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         null
       ]
@@ -1782,16 +1742,16 @@
           "upc": "0001769600061"
         },
         {
-          "price": 6.79,
+          "price": 7.79,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Delimex Beef & Cheese Taquitos Frozen Snacks, Box 19.2 oz",
+          "label": "Jose Ole Beef & Cheese Flour Frozen Taquitos 22.5 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1814,14 +1774,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "196010254",
-          "upc": "0007343500004",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -1833,14 +1791,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "196010254",
-          "upc": "0007343500004",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 5,
@@ -1851,8 +1807,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1908,8 +1864,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -1990,8 +1946,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2071,14 +2027,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188590106",
-          "upc": "0007790011553",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 8.99,
@@ -2090,14 +2044,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188590106",
-          "upc": "0007790011553",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 6.99,
@@ -2108,8 +2060,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2132,14 +2084,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970107100",
-          "upc": "0003000065970",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.99,
@@ -2151,14 +2101,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970107100",
-          "upc": "0003000065970",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.29,
@@ -2169,8 +2117,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2218,16 +2166,16 @@
           "upc": "0060205010350"
         },
         {
-          "price": 14.99,
+          "price": 4.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "505 Southwestern Medium Flame Roasted Hatch Valley Green Chile Sauce 40 oz",
+          "label": "505 Southwestern® Medium Flame Roasted Hatch Valley Green Chile 16 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2283,8 +2231,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2307,14 +2255,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970028885",
-          "upc": "0021343700000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.39,
@@ -2326,14 +2272,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970028838",
-          "upc": "0021374700000",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         null
       ]
@@ -2389,8 +2333,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2446,8 +2390,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2584,14 +2528,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970035319",
-          "upc": "0007794800906",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.99,
@@ -2603,14 +2545,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970035319",
-          "upc": "0007794800906",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -2621,8 +2561,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2678,16 +2618,16 @@
           "upc": "0005210003491"
         },
         {
-          "price": 0.99,
+          "price": 0.5,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "McCormick Original Taco Seasoning Mix 1 oz",
+          "label": "Original Taco Seasoning - Kroger - 1 Oz 1 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2751,8 +2691,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2816,8 +2756,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2881,8 +2821,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -2946,8 +2886,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3003,8 +2943,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3131,8 +3071,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3237,8 +3177,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3304,8 +3244,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3426,8 +3366,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3475,7 +3415,7 @@
           "upc": "0048404007201"
         },
         {
-          "price": 2.25,
+          "price": 1.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "each",
@@ -3483,8 +3423,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-11",
-          "observed_at": "2026-12-11T05:50:42.061Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3554,8 +3494,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3635,14 +3575,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960134623",
-          "upc": "0007342001614",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 5,
@@ -3654,14 +3592,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "136200019",
-          "upc": "0007342000011",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.19,
@@ -3672,8 +3608,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3729,8 +3665,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3786,8 +3722,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3857,8 +3793,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3928,8 +3864,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -3999,8 +3935,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4037,14 +3973,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188560212",
-          "upc": "0002113015828",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 5.99,
@@ -4056,14 +3990,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "188560212",
-          "upc": "0002113015828",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.79,
@@ -4074,8 +4006,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4131,8 +4063,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4202,8 +4134,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4273,8 +4205,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4344,8 +4276,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4401,8 +4333,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4439,14 +4371,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960273951",
-          "upc": "0002113003234",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -4458,14 +4388,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960273951",
-          "upc": "0002113003234",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 6.29,
@@ -4476,8 +4404,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4547,8 +4475,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4604,8 +4532,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4630,8 +4558,8 @@
           "source_scope": "farmington",
           "source_zip": "87401",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8278048?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         {
@@ -4677,8 +4605,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4748,8 +4676,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4786,14 +4714,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "137100658",
-          "upc": "0002113004380",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 7,
@@ -4805,14 +4731,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "137100654",
-          "upc": "0002100061223",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.49,
@@ -4823,8 +4747,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4872,16 +4796,16 @@
           "upc": "0002113007108"
         },
         {
-          "price": 5.49,
+          "price": 1.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "floz",
-          "label": "Kroger® Half and Half Half Gallon 1/2 gal",
+          "label": "Kroger® Half and Half Pint 1 pt",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4929,16 +4853,16 @@
           "upc": "0007225001137"
         },
         {
-          "price": 4.49,
+          "price": 1.59,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Nature's Own Perfectly Crafted White Bread, Thick Sliced Non-GMO Sandwich Bread, 22 oz Loaf 22 oz",
+          "label": "Smart Way™ White Bread 20 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -4994,8 +4918,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5018,14 +4942,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "117100030",
-          "upc": "0001600010610",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.99,
@@ -5037,14 +4959,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "117100030",
-          "upc": "0001600010610",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.39,
@@ -5055,8 +4975,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5079,14 +4999,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960041240",
-          "upc": "0002113025006",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 7.49,
@@ -5098,14 +5016,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960041240",
-          "upc": "0002113025006",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -5116,8 +5032,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5173,8 +5089,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5244,8 +5160,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5282,14 +5198,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "128350149",
-          "upc": "0004112907782",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.99,
@@ -5301,14 +5215,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "128350185",
-          "upc": "0002113049341",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.19,
@@ -5319,8 +5231,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5357,14 +5269,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "204100011",
-          "upc": "0005150025516",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 5.99,
@@ -5376,14 +5286,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "204100011",
-          "upc": "0005150025516",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.59,
@@ -5394,8 +5302,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5457,16 +5365,16 @@
           "upc": "0002113046247"
         },
         {
-          "price": 2.99,
+          "price": 2.09,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Smucker's Concord Grape Jelly 18 oz",
+          "label": "Smart Way™ Grape Jelly 18 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5514,16 +5422,16 @@
           "upc": "0004119210223"
         },
         {
-          "price": 3.79,
+          "price": 2,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Honey Bunches of Oats Honey Roasted Breakfast Cereal, 12 oz Box 12 oz",
+          "label": "Kroger® Corn Flakes Toasted Cereal 18 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5546,14 +5454,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "111050070",
-          "upc": "0003000001040",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -5565,26 +5471,24 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "111050070",
-          "upc": "0003000001040",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
-          "price": 3.29,
-          "promo_price": null,
+          "price": 2,
+          "promo_price": 1.79,
           "unit_price": null,
           "unit": "oz",
-          "label": "Quaker® Maple & Brown Sugar Instant Oatmeal 8 ct",
-          "sale": false,
-          "deal_type": "regular",
+          "label": "FRUIT & CREAM VARIETY PACK NATURALLY FLAVORED INSTANT OATMEAL 8 PK - KROGER - 8.4 OZ 8.4 oz",
+          "sale": true,
+          "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5608,8 +5512,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5679,8 +5583,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5750,8 +5654,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5775,8 +5679,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5832,8 +5736,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5881,16 +5785,16 @@
           "upc": "0002113051282"
         },
         {
-          "price": 4.39,
-          "promo_price": 3.49,
+          "price": 3.29,
+          "promo_price": 3,
           "unit_price": null,
           "unit": "floz",
-          "label": "Kroger® 100% Pure Vegetable Oil 48 fl oz",
+          "label": "Kroger® 100% Pure Vegetable Oil 32 fl oz",
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -5913,14 +5817,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "115200002",
-          "upc": "0002113051267",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 9.99,
@@ -5932,14 +5834,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "115200005",
-          "upc": "0004179000160",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 6.79,
@@ -5950,8 +5850,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6021,8 +5921,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6047,8 +5947,8 @@
           "source_scope": "farmington",
           "source_zip": "87401",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8278048?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         {
@@ -6094,8 +5994,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6120,8 +6020,8 @@
           "source_scope": "farmington",
           "source_zip": "87401",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8278048?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         {
@@ -6159,16 +6059,16 @@
           "upc": "0002113053056"
         },
         {
-          "price": 2.29,
+          "price": 0.69,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Kroger® Russet Potatoes Bag 5 lb",
+          "label": "Russet Potato 1 lb",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6224,8 +6124,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6287,16 +6187,16 @@
           "upc": "0002113098134"
         },
         {
-          "price": 2.29,
+          "price": 3.49,
           "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Kroger® Tender Baby Spinach Bag Salad 10 oz",
+          "label": "Simple Truth Organic® Baby Spinach 5 oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6366,8 +6266,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6390,14 +6290,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "184070083",
-          "upc": "0081588701026",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4,
@@ -6409,14 +6307,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960015089",
-          "upc": "0775104300036",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 7.29,
@@ -6427,8 +6323,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6476,16 +6372,16 @@
           "upc": "0002113000998"
         },
         {
-          "price": 5,
+          "price": 1.99,
           "promo_price": null,
           "unit_price": null,
           "unit": "lb",
-          "label": "Kroger® Fresh Navel Oranges Bag 4 lb",
+          "label": "Cara Cara Navel Oranges 1 lb",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6555,8 +6451,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6626,8 +6522,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6697,8 +6593,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6723,8 +6619,8 @@
           "source_scope": "farmington",
           "source_zip": "87401",
           "source_url": "https://backflipp.wishabi.com/flipp/flyers/8278048?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         },
         {
@@ -6737,14 +6633,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "147010060",
-          "upc": "0002113009021",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.49,
@@ -6756,14 +6650,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "147010060",
-          "upc": "0002113009021",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 1.29,
@@ -6774,8 +6666,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6831,8 +6723,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6888,8 +6780,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6912,14 +6804,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960131004",
-          "upc": "0007218063811",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.99,
@@ -6931,14 +6821,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960131004",
-          "upc": "0007218063811",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.99,
@@ -6949,8 +6837,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -6973,14 +6861,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "147150021",
-          "upc": "0001312001417",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.99,
@@ -6992,26 +6878,24 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "147150021",
-          "upc": "0001312001417",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
-          "price": 4.79,
-          "promo_price": 3.99,
+          "price": 3.29,
+          "promo_price": null,
           "unit_price": null,
           "unit": "oz",
-          "label": "Ore-Ida Crispy Crinkles Crinkle-Cut Frozen French Fries 32 oz",
-          "sale": true,
-          "deal_type": "promo",
+          "label": "Kroger® Crinkle-Cut Frozen French Fries 32 oz",
+          "sale": false,
+          "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7034,14 +6918,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2027-01-05T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "142100645",
-          "upc": "0002113008802",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -7053,26 +6935,24 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "970025777",
-          "upc": "0007283008109",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.19,
           "promo_price": 2.99,
           "unit_price": null,
           "unit": "floz",
-          "label": "Kroger® 1883 Vanilla Ice Cream Tub 48 oz",
+          "label": "Kroger® Cookies and Cream Ice Cream Tub 48 oz",
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7095,14 +6975,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "127101868",
-          "upc": "0007373100415",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 3.99,
@@ -7114,14 +6992,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "127101868",
-          "upc": "0007373100415",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248558?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.99,
@@ -7132,8 +7008,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7156,14 +7032,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-28T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "127100031",
-          "upc": "0004156514016",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8248443?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 2.49,
@@ -7175,14 +7049,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960072458",
-          "upc": "0007873200413",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 4.99,
@@ -7193,8 +7065,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7242,16 +7114,16 @@
           "upc": "0002113045269"
         },
         {
-          "price": 14.49,
-          "promo_price": 12.99,
+          "price": 13.49,
+          "promo_price": 9.99,
           "unit_price": null,
           "unit": "oz",
-          "label": "Kroger® Original Medium Roast Ground Coffee 29 oz",
+          "label": "STARBUCKS Medium Roast Pike Place Ground Coffee 12oz Bag 12 oz",
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7307,8 +7179,8 @@
           "sale": true,
           "deal_type": "promo",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7360,12 +7232,12 @@
           "promo_price": null,
           "unit_price": null,
           "unit": "floz",
-          "label": "Sprite® Lemon-Lime Caffeine Free Soda Cans 12 pk / 12 fl oz",
+          "label": "Coca-Cola® Soda Cans 12 pk / 12 fl oz",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7421,8 +7293,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7445,14 +7317,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960155610",
-          "upc": "0002113026190",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 17.99,
@@ -7464,26 +7334,24 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960155610",
-          "upc": "0002113026190",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
-          "price": 10.99,
+          "price": 3,
           "promo_price": null,
           "unit_price": null,
           "unit": "roll",
-          "label": "Kroger® Ultra Paper Towels With Absorbing Power Double Rolls 6 rolls",
+          "label": "Kroger® Glimmer Select-A-Sheet Paper Towels Double Rolls 2 rolls",
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7539,8 +7407,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7563,14 +7431,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "971208597",
-          "upc": "0003077217523",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 8.99,
@@ -7582,14 +7448,12 @@
           "deal_type": "coupon",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "971306628",
-          "upc": "0007261347463",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 20.99,
@@ -7600,8 +7464,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
@@ -7624,14 +7488,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Albertsons",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960154212",
-          "upc": "0001258778459",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265666?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 9.99,
@@ -7643,14 +7505,12 @@
           "deal_type": "weekly_ad",
           "deal_ends": "2026-12-25T23:59:59-05:00",
           "source": "Flipp weekly ad — Safeway",
-          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
-          "automated": true,
-          "pid": "960154212",
-          "upc": "0001258778459",
           "source_scope": "farmington",
-          "source_zip": "87401"
+          "source_zip": "87401",
+          "source_url": "https://backflipp.wishabi.com/flipp/flyers/8265740?locale=en-us&postal_code=87401",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
+          "automated": true
         },
         {
           "price": 7.79,
@@ -7661,8 +7521,8 @@
           "sale": false,
           "deal_type": "regular",
           "source": "Official Kroger API — Smith's Farmington",
-          "observed": "2026-12-19",
-          "observed_at": "2026-12-19T17:00:45.185Z",
+          "observed": "2026-12-20",
+          "observed_at": "2026-12-20T17:18:48.040Z",
           "automated": true
         }
       ]
