@@ -1,19 +1,31 @@
 {
   "meta": {
     "location": "Farmington, NM",
-    "updated_at": "2026-12-23T18:58:14.299Z",
+    "updated_at": "2026-12-24T18:42:38.419Z",
     "note": "Publicly verifiable store deals. Personalized account-only offers are tracked by type but cannot be assumed available to every shopper.",
     "source_checks": [
       {
+        "source": "ScrapeOps / Walmart",
+        "status": 403,
+        "checked_at": "2026-12-24T18:42:38.419Z",
+        "attempted": 1,
+        "matched": 0
+      },
+      {
         "source": "Thunderbit / Sam's Club",
         "status": 402,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "error": "insufficient_credits"
+      },
+      {
+        "source": "Thunderbit / Walmart",
+        "status": 402,
+        "checked_at": "2026-12-24T18:42:38.419Z"
       },
       {
         "source": "Flipp/Wishabi Farmington",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "flyers": 5,
         "items": 715,
         "deals": {
@@ -23,21 +35,16 @@
         }
       },
       {
-        "source": "Thunderbit / Walmart",
-        "status": 402,
-        "checked_at": "2026-12-23T18:58:14.299Z"
-      },
-      {
-        "source": "ScrapeOps / Walmart",
-        "status": 403,
-        "checked_at": "2026-12-23T18:58:14.299Z",
-        "attempted": 1,
+        "source": "Open Prices",
+        "status": 200,
+        "checked_at": "2026-12-24T18:42:38.419Z",
+        "nearby_rows": 0,
         "matched": 0
       },
       {
         "source": "Flipp/Wishabi NM 87101",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "flyers": 2,
         "items": 283,
         "deals": {
@@ -45,18 +52,11 @@
           "Albertsons": 206,
           "Walmart": 13
         }
-      },
-      {
-        "source": "Open Prices",
-        "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
-        "nearby_rows": 0,
-        "matched": 0
       },
       {
         "source": "Flipp/Wishabi NM 87501",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "flyers": 2,
         "items": 283,
         "deals": {
@@ -66,9 +66,15 @@
         }
       },
       {
+        "source": "Sam's Club",
+        "status": 200,
+        "checked_at": "2026-12-24T18:42:38.419Z",
+        "blocked": true
+      },
+      {
         "source": "Flipp/Wishabi NM 88001",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "flyers": 3,
         "items": 351,
         "deals": {
@@ -78,15 +84,15 @@
         }
       },
       {
-        "source": "Sam's Club",
+        "source": "Walmart",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "blocked": true
       },
       {
         "source": "Flipp/Wishabi NM 88201",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "flyers": 2,
         "items": 283,
         "deals": {
@@ -96,27 +102,21 @@
         }
       },
       {
-        "source": "Walmart",
-        "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
-        "blocked": true
-      },
-      {
         "source": "Kroger API / Smith's",
         "status": 200,
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "location_id": "70600409"
       },
       {
         "source": "Safeway product API",
         "status": "error",
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "error": "fetch failed"
       },
       {
         "source": "Albertsons product API",
         "status": "error",
-        "checked_at": "2026-12-23T18:58:14.299Z",
+        "checked_at": "2026-12-24T18:42:38.419Z",
         "error": "fetch failed"
       }
     ]
